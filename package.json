@@ -1,0 +1,11 @@
+{
+  "name": "shell",
+  "description": "Building shell",
+  "type": "module",
+  "scripts": {
+    "dev": "bun run src/main.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}
